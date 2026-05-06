@@ -1,0 +1,227 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.intro {
+  text-align: center;
+  padding: var(--space-2xl) 0;
+}
+
+.title {
+  font-size: var(--font-size-4xl);
+  margin-bottom: var(--space-md);
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.lead {
+  font-size: var(--font-size-xl);
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.bio {
+  padding: var(--space-xl) 0;
+}
+
+.bioContent {
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  padding: var(--space-xl);
+}
+
+.sectionTitle {
+  font-size: var(--font-size-2xl);
+  margin-bottom: var(--space-lg);
+  color: var(--color-text);
+}
+
+.paragraph {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  margin-bottom: var(--space-md);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.stat {
+  text-align: center;
+  padding: var(--space-md);
+  background: var(--color-background);
+  border-radius: var(--radius-md);
+}
+
+.statNumber {
+  display: block;
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.statLabel {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-top: var(--space-xs);
+}
+
+.experience {
+  padding: var(--space-xl) 0;
+}
+
+.timeline {
+  position: relative;
+  padding-left: var(--space-xl);
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--color-border);
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: var(--space-xl);
+}
+
+.timelineMarker {
+  position: absolute;
+  left: calc(-1 * var(--space-xl) + 10px);
+  top: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 3px solid var(--color-background);
+}
+
+.timelineContent {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+}
+
+.jobTitle {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--space-xs);
+}
+
+.jobMeta {
+  display: flex;
+  gap: var(--space-md);
+  align-items: center;
+  margin-bottom: var(--space-sm);
+}
+
+.company {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.period {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.jobDescription {
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.responsibilities {
+  list-style: none;
+  padding-left: var(--space-md);
+}
+
+.responsibilities li {
+  position: relative;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-xs);
+  padding-left: var(--space-md);
+}
+
+.responsibilities li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+}
+
+.education {
+  padding: var(--space-xl) 0;
+}
+
+.educationGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-lg);
+}
+
+.educationCard {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  text-align: center;
+}
+
+.educationIcon {
+  color: var(--color-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.educationTitle {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--space-xs);
+}
+
+.educationInstitution {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.educationYear {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  margin-top: var(--space-xs);
+}
+
+@media (max-width: 768px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline {
+    padding-left: var(--space-lg);
+  }
+
+  .timeline::before {
+    left: 10px;
+  }
+
+  .timelineMarker {
+    left: calc(-1 * var(--space-lg) + 5px);
+  }
+
+  .jobMeta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
